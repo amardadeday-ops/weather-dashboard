@@ -1,0 +1,57 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-image: url('sky.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;              
+    margin: 0;      
+    padding: 30px;
+}
+
+h1 {
+    color: #333;
+    text-shadow: 1px 1px 2px #aaa;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #00bfff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-left: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #009acd;
+}
+
+#inputContainer {
+    margin-top: 20px;
+}
+
+#result {
+    display: block;      
+    margin: 25px auto 0;  
+    font-size: 18px;
+    background-color: #e0f7fa;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    width: 300px;         
+    text-align: center;  
+}
+
